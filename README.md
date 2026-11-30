@@ -154,6 +154,11 @@ Inspect full end-to-end runs and invariance proof tables in [`examples/`](./exam
 **Why not just ask an LLM to "make this clearer and more concise"?**
 Generic rewrite prompts routinely commit silent scientific errors: dropping seed counts, deleting a single failing OOD split to make the summary flow better, turning *"sufficient condition degenerates"* into *"algorithm fails"*, or upgrading an unapproved proposal into a committed plan. `codex-clarity` enforces an explicit dichotomy between compliance noise and truth-critical boundaries, backed by a 5-gate invariance check.
 
+**Can Codex itself run `codex-clarity`, or do I need a second agent?**
+Both work—with a clear tradeoff:
+- **Best results (Recommended — Cross-Agent Handoff)**: Let **Codex** write the raw research notes and experiment artifacts, then invoke `codex-clarity` from **Claude Code, Cursor, Antigravity, or Gemini CLI** in the same workspace. A different model family has no Codex hedging reflex, giving the strongest prose clarity, structural intuition, and natural oral-script flow.
+- **Codex-only fallback (Fresh Second Pass)**: You can also run `codex-clarity` directly inside **Codex CLI**, provided you start a **clean, separate editing thread** over the saved files rather than asking Codex to research and de-hedge in the same long session. Structure and audit-ledger separation improve sharply with near-zero risk of overclaiming, though the prose remains slightly drier than a cross-model frontend.
+
 **Does it work on outputs from Claude Code or Deep Research too?**
 Yes. While the failure taxonomy is calibrated specifically for Codex's unusually strong front-end defensive templates, the workflow handles any over-hedged AI research memo cleanly.
 
