@@ -1,0 +1,20 @@
+{
+  "name": "codex-clarity",
+  "version": "1.0.0",
+  "description": "Audit, de-hedge, and clarify Codex-generated research documents, evaluations, and talk scripts (EN & ZH) into rigorous graduate/PhD prose with 100% conclusion invariance.",
+  "author": {
+    "name": "mahirunox",
+    "url": "https://github.com/mahirunox"
+  },
+  "homepage": "https://github.com/mahirunox/codex-clarity",
+  "repository": "https://github.com/mahirunox/codex-clarity",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "research",
+    "academic-writing",
+    "de-hedging",
+    "agent-skills",
+    "clarity"
+  ]
+}

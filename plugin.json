@@ -1,0 +1,18 @@
+{
+  "name": "codex-clarity",
+  "displayName": "Codex Clarity",
+  "version": "1.0.0",
+  "description": "Audit, de-hedge, and clarify Codex-generated research documents, evaluations, and talk scripts (EN & ZH) into rigorous graduate/PhD prose with 100% conclusion invariance.",
+  "author": {
+    "name": "mahirunox",
+    "url": "https://github.com/mahirunox"
+  },
+  "homepage": "https://github.com/mahirunox/codex-clarity",
+  "repository": "https://github.com/mahirunox/codex-clarity",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit the latest Codex research memo in this workspace: strip defensive boilerplate, keep every mathematical assumption and negative result intact, and summarize conclusions first.",
+    "Review this Codex-drafted presentation script against the raw paper and slides, remove self-sabotaging hedging and translationese, and return a clean spoken version without modifying binary files.",
+    "读取当前目录里 Codex 最新产出的研究笔记与实验评估，剥离防御性免责腔与审计流水账，在严格保持结论与边界等价的前提下整理出硕博级清晰解读。"
+  ]
+}
